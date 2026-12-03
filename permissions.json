@@ -1,0 +1,16 @@
+{
+  "allow": [
+    "scan",
+    "catalog",
+    "read_skill",
+    "evaluate_product_safety",
+    "evaluate_biometry_trend",
+    "search"
+  ],
+  "ask": [
+    "run_script"
+  ],
+  "deny": [
+    "shell"
+  ]
+}

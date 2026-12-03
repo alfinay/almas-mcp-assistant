@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "almas-stdio": {
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": ["-m", "almas_stdio.server"],
+      "cwd": "${workspaceFolder}"
+    },
+    "almas-sse": {"url": "http://127.0.0.1:8000/sse"}
+  }
+}
